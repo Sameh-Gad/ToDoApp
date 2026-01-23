@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="todo-container">
+    <div class="add-task">
+      <input type="text" placeholder="Add a new task" />
+      <button class="plus">+</button>
+    </div>
+
+    <div class="tasks-content"></div>
+  </div>
+
+  <div class="task-stats">
+    <div class="tasks-count">
+      Tasks <span>0</span>
+    </div>
+
+    <div class="tasks-completed">
+      Completed <span>0</span>
+    </div>
+  </div>
+
+  <div class="tasks-actions">
+    <button class="finish-all">Finish All</button>
+    <button class="delete-all">Delete All</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="main.js"></script>
+</body>
+</html>
