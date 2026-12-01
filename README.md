@@ -2,6 +2,8 @@
 
 A task list built with vanilla JavaScript. Tasks are saved in the browser with localStorage, so they survive a refresh.
 
+A small JavaScript practice project focused on DOM manipulation and persistent task management using Local Storage.
+
 ## Features
 
 - Add tasks with the button or the Enter key, duplicates are rejected
