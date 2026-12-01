@@ -47,7 +47,7 @@ function addTask() {
 addBtn.addEventListener("click", addTask);
 
 // Add task on Enter key press
-input.addEventListener("keypress", e => {
+input.addEventListener("keydown", e => {
   if (e.key === "Enter") addTask();
 });
 
@@ -85,6 +85,13 @@ tasksContainer.addEventListener("click", e => {
   }
 });
 
+// Escape user text before it is inserted as HTML
+function escapeHtml(text) {
+  const div = document.createElement("div");
+  div.textContent = text;
+  return div.innerHTML.split('"').join("&quot;");
+}
+
 // Render Tasks Function
 function renderTasks() {
   if (tasks.length === 0) {
@@ -93,8 +100,8 @@ function renderTasks() {
     let html = "";
     tasks.forEach(t => {
       html += `
-        <span class="task-box ${t.completed ? "finished" : ""}" data-text="${t.text}">
-          ${t.text}
+        <span class="task-box ${t.completed ? "finished" : ""}" data-text="${escapeHtml(t.text)}">
+          ${escapeHtml(t.text)}
           <span class="delete">Delete</span>
         </span>
       `;
